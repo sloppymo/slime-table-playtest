@@ -1,5 +1,5 @@
 7ccd1e5dd2fdfdf854168b83858a5a5a9fc978e11850b1d26500f1b415e196b7  ./SOURCE-COMMIT.txt
-e1d67a6c7deca2c7e89629dddf172b025af5cc9f53fe2287e16816e0d4e23ad4  ./Slime-Table.html
+0e4252db786d2e23666805c21338c7011989a5c208a0a5eeafc27485a2aeb7bd  ./Slime-Table.html
 cb065274c8f67bd3681edbc6dfb6a9a5b93648913a385214d59a272aa52235f3  ./assets/backdrops/manifest.json
 ebd436203f77baefe7a2d2226aebfc444d0ea439d8b6a20213c2f8f21ada7c8b  ./assets/backdrops/night-glass.webp
 ac06e4df1c2659520a268d21a04d34dde42cb2a25c41709acbd165289e186e9a  ./assets/backdrops/peach-enamel.webp
@@ -11,5 +11,5 @@ d63f4a46e78bdb3d2e1966a24a7c94bc949f7fdec067e6d9b7be7ad42dbbedd3  ./assets/backd
 b3b17eb4032c8a2632ca5189c97f55c1c0be72809181ddd2248eaad58b7965a9  ./assets/slime-table-icon.png
 e4b027d35827d12e30fabf53837f61ff6c102c67ed879066138d1b05324fdd2d  ./assets/title/cherry-glass.webp
 b5a50716913b3c3b3b385b4661069fab4b6098d0106f6f7caf6f0e363bd257ad  ./index.html
-bc2270934ba9f660da7dbf0a5ba6441a6e71f142ce35ceac7ae09e3bf1f9c8b0  ./play.html
-102ff9354d6a7e9728c87b3d1b2a4c06385857839c4af115f76bf7e15e14298c  ./slime-table.webmanifest
+29ad469852454ba987a6a5753cdabe1e4099803344e0b070cab8f65e1c8cedcb  ./play.html
+5830c87b3c28c84e874dfe37ac5d5856630c81200e2435eb159de1fca9ccb1ef  ./slime-table.webmanifest

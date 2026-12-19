@@ -8,6 +8,14 @@
 <link rel="manifest" href="./slime-table.webmanifest">
 <link rel="apple-touch-icon" href="./assets/slime-table-icon.png">
 <title>Slime Table</title>
+<script>
+  // Existing Home Screen installs may still launch the original, unversioned URL.
+  const launchUrl = new URL(location.href);
+  if (launchUrl.searchParams.get("lap") === "on" && !launchUrl.searchParams.has("release")) {
+    launchUrl.searchParams.set("release", "2b759ac");
+    location.replace(launchUrl.href);
+  }
+</script>
 <link rel="icon" href="data:,">
 <style>
   html, body { margin:0; width:100%; height:100%; overflow:hidden; background:#e9dfd2 }
