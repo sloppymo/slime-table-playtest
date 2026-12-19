@@ -1,5 +1,6 @@
+dcc52bef1baadd0eec74f7db7ad0cb88271b9d87ee390e52d34a6b50b7979bf8  ./Lap-Tray-Rotate.html
 7ccd1e5dd2fdfdf854168b83858a5a5a9fc978e11850b1d26500f1b415e196b7  ./SOURCE-COMMIT.txt
-0e4252db786d2e23666805c21338c7011989a5c208a0a5eeafc27485a2aeb7bd  ./Slime-Table.html
+c92e4eafed74ab37d1568d2751600ae109c568757b05130028fcf3ce6a8841ca  ./Slime-Table.html
 cb065274c8f67bd3681edbc6dfb6a9a5b93648913a385214d59a272aa52235f3  ./assets/backdrops/manifest.json
 ebd436203f77baefe7a2d2226aebfc444d0ea439d8b6a20213c2f8f21ada7c8b  ./assets/backdrops/night-glass.webp
 ac06e4df1c2659520a268d21a04d34dde42cb2a25c41709acbd165289e186e9a  ./assets/backdrops/peach-enamel.webp
@@ -11,5 +12,6 @@ d63f4a46e78bdb3d2e1966a24a7c94bc949f7fdec067e6d9b7be7ad42dbbedd3  ./assets/backd
 b3b17eb4032c8a2632ca5189c97f55c1c0be72809181ddd2248eaad58b7965a9  ./assets/slime-table-icon.png
 e4b027d35827d12e30fabf53837f61ff6c102c67ed879066138d1b05324fdd2d  ./assets/title/cherry-glass.webp
 b5a50716913b3c3b3b385b4661069fab4b6098d0106f6f7caf6f0e363bd257ad  ./index.html
-29ad469852454ba987a6a5753cdabe1e4099803344e0b070cab8f65e1c8cedcb  ./play.html
-5830c87b3c28c84e874dfe37ac5d5856630c81200e2435eb159de1fca9ccb1ef  ./slime-table.webmanifest
+2d84cd254132d75f31f78346fdf463e5f97f0f2ab6613a40e936aaee8ee0728a  ./play.html
+2d84cd254132d75f31f78346fdf463e5f97f0f2ab6613a40e936aaee8ee0728a  ./rotate.html
+e08770f9a659d669c5fa4b188178640696fb10fdd1a549fdac67d6ad20bd76cd  ./slime-table.webmanifest

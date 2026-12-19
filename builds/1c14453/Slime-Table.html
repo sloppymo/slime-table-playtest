@@ -9,11 +9,14 @@
 <link rel="apple-touch-icon" href="./assets/slime-table-icon.png">
 <title>Slime Table</title>
 <script>
-  // Existing Home Screen installs may still launch the original, unversioned URL.
-  const launchUrl = new URL(location.href);
-  if (launchUrl.searchParams.get("lap") === "on" && !launchUrl.searchParams.has("release")) {
-    launchUrl.searchParams.set("release", "2b759ac");
-    location.replace(launchUrl.href);
+  // Keep existing Home Screen installations on the current lap tray.
+  {
+    const launchUrl = new URL(location.href);
+    if (launchUrl.searchParams.get("lap") === "on") {
+      launchUrl.pathname = launchUrl.pathname.replace(/Slime-Table[.]html$/, "Lap-Tray-Rotate.html");
+      launchUrl.searchParams.delete("release");
+      location.replace(launchUrl.href);
+    }
   }
 </script>
 <link rel="icon" href="data:,">
