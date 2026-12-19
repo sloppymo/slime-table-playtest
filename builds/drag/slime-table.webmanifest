@@ -1,0 +1,16 @@
+{
+  "id": "./index.html",
+  "name": "Slime Table Drag",
+  "start_url": "./Lap-Tray-Rotate.html?demo=on&preset=celadon-glass&pockets=softbox&bubbleMerge=on&bubblePressure=on&response=on&shape=round&backdrop=rainwashed-celadon&tools=on&maker=on&firstMinute=on&bridge=on&stitch=on&windowpane=on&clouding=on&edge=smooth&comb=on&cubes=optional&glitter=on&glitterLook=fine&thumbprint=on&gestureaudio=on&resume=on&cutterDepth=on&snailValve=on&jellyShell=on&colorFold=on&traySize=large&satinHoney=on&layout=table&materials=on&lap=on",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#adb48e",
+  "theme_color": "#adb48e",
+  "icons": [
+    {
+      "src": "./assets/slime-table-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

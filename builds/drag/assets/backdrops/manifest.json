@@ -1,0 +1,72 @@
+{
+  "assets": {
+    "porcelain-ink": {
+      "title": "Porcelain & Ink",
+      "method": "Procedural studio PBR (Python: NumPy, OpenCV, SciPy, Pillow)",
+      "source": "art/backdrops/build_backdrops.py (deterministic seed)",
+      "provenance": "100% original procedural synthesis; zero borrowed product imagery or external assets.",
+      "id": "porcelain-ink",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "aspect": "4:3",
+      "master_png": "art/backdrops/masters/porcelain-ink.png",
+      "master_bytes": 1456199,
+      "runtime_webp": "assets/backdrops/porcelain-ink.webp",
+      "runtime_bytes": 25534,
+      "runtime_sha256": "7b84e85b480517ae5cdbd7e1fb0f7d9422f14f9e733557ad609b7bfbc2fee9db"
+    },
+    "pool-tile": {
+      "title": "Pool Tile",
+      "method": "AI studio material exploration cleaned, seam-softened & finished in Python",
+      "source": "art/backdrops/explorations/02_pool_tile_nano.jpg + art/backdrops/build_backdrops.py",
+      "provenance": "Original AI-generated overhead material study (Nano Banana) cleaned and finished locally; zero borrowed product imagery.",
+      "id": "pool-tile",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "aspect": "4:3",
+      "master_png": "art/backdrops/masters/pool-tile.png",
+      "master_bytes": 2603829,
+      "runtime_webp": "assets/backdrops/pool-tile.webp",
+      "runtime_bytes": 106278,
+      "runtime_sha256": "5c413d945049e3eaa377547254caab41e5ad663a8467ed03ef4877020ddc5d19"
+    },
+    "peach-enamel": {
+      "title": "Peach Enamel",
+      "method": "Procedural studio PBR (Python: NumPy, OpenCV, SciPy, Pillow)",
+      "source": "art/backdrops/build_backdrops.py (deterministic seed)",
+      "provenance": "100% original procedural synthesis; zero borrowed product imagery or external assets.",
+      "id": "peach-enamel",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "aspect": "4:3",
+      "master_png": "art/backdrops/masters/peach-enamel.png",
+      "master_bytes": 1502854,
+      "runtime_webp": "assets/backdrops/peach-enamel.webp",
+      "runtime_bytes": 21614,
+      "runtime_sha256": "ac06e4df1c2659520a268d21a04d34dde42cb2a25c41709acbd165289e186e9a"
+    },
+    "night-glass": {
+      "title": "Night Glass",
+      "method": "AI studio material exploration smudge-healed, slate-violet calibrated & finished in Python",
+      "source": "art/backdrops/explorations/04_night_glass_nano.jpg + art/backdrops/build_backdrops.py",
+      "provenance": "Original AI-generated overhead material study (Nano Banana) cleaned and finished locally; zero borrowed product imagery.",
+      "id": "night-glass",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "aspect": "4:3",
+      "master_png": "art/backdrops/masters/night-glass.png",
+      "master_bytes": 2282919,
+      "runtime_webp": "assets/backdrops/night-glass.webp",
+      "runtime_bytes": 83602,
+      "runtime_sha256": "ebd436203f77baefe7a2d2226aebfc444d0ea439d8b6a20213c2f8f21ada7c8b"
+    }
+  }
+}
