@@ -1,4 +1,4 @@
-dcc52bef1baadd0eec74f7db7ad0cb88271b9d87ee390e52d34a6b50b7979bf8  ./Lap-Tray-Rotate.html
+c5f6617e178c05a70110dd507535e3b28a81a38b18104babd45334e3f7b79e97  ./Lap-Tray-Rotate.html
 7ccd1e5dd2fdfdf854168b83858a5a5a9fc978e11850b1d26500f1b415e196b7  ./SOURCE-COMMIT.txt
 c92e4eafed74ab37d1568d2751600ae109c568757b05130028fcf3ce6a8841ca  ./Slime-Table.html
 cb065274c8f67bd3681edbc6dfb6a9a5b93648913a385214d59a272aa52235f3  ./assets/backdrops/manifest.json
@@ -8,6 +8,7 @@ ac06e4df1c2659520a268d21a04d34dde42cb2a25c41709acbd165289e186e9a  ./assets/backd
 7b84e85b480517ae5cdbd7e1fb0f7d9422f14f9e733557ad609b7bfbc2fee9db  ./assets/backdrops/porcelain-ink.webp
 500c18ba6cc7683bbd12a7b0ad1103d063c3b79aad90276a3eaeb2fee4225c67  ./assets/backdrops/rainwashed-celadon.webp
 d63f4a46e78bdb3d2e1966a24a7c94bc949f7fdec067e6d9b7be7ad42dbbedd3  ./assets/backdrops/salt-speckle-stoneware.webp
+99234daa622bbee88e7053edc0ba19cbf10ddd56eff2215a358493e181910b80  ./assets/maple-rim-ipad.png
 9ebf6f41999d3c189f80ca56c7260aa19d068a4e6319b7c0e108ee6168380473  ./assets/maple-rim.webp
 b3b17eb4032c8a2632ca5189c97f55c1c0be72809181ddd2248eaad58b7965a9  ./assets/slime-table-icon.png
 e4b027d35827d12e30fabf53837f61ff6c102c67ed879066138d1b05324fdd2d  ./assets/title/cherry-glass.webp
