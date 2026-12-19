@@ -437,7 +437,19 @@
     .lap #table-dock .table-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:3px }
     .lap #table-dock .table-grid button { font-size:10px }
   }
+  #rotate-notice { display:none }
+  @media (orientation:portrait) {
+    body.lap > :not(#rotate-notice) { visibility:hidden }
+    .lap #rotate-notice {
+      position:fixed; inset:0; z-index:10000; display:grid; place-items:center;
+      box-sizing:border-box; text-align:center; background:#adb48e; color:#283024;
+      padding:max(24px, env(safe-area-inset-top)) max(24px, env(safe-area-inset-right))
+        max(24px, env(safe-area-inset-bottom)) max(24px, env(safe-area-inset-left));
+      font:600 clamp(1.35rem, 4vw, 2rem)/1.25 system-ui, sans-serif;
+    }
+  }
 </style>
+<div id="rotate-notice" role="status">Turn your iPad sideways</div>
 <canvas aria-label="Slime Table. Drag the jelly to stretch it. Rub small circles and lift to make a bubble. Sweep inward or squeeze with two fingers. Tap bubbles to pop. Press R to reset."></canvas>
 <button id="reset" aria-label="Reset slime"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v6h6M4 10a8.2 8.2 0 1 1 1.4 7"/></svg></button>
 <button id="sound" hidden aria-pressed="false" aria-label="Enable pop sounds"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="off" d="m16 10 5 5m0-5-5 5"/><path class="on" d="M16 9q3 3 0 6M19 6q6 6 0 12"/></svg></button>
