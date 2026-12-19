@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ecefe4">
+  <title>Slime Table</title>
+  <style>
+    :root {
+      color-scheme: light;
+      color: #283c34;
+      background: #ecefe4;
+      font: 16px system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      padding: max(18px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right))
+               max(18px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(ellipse at 20% 11%, #f9f6ed 0%, transparent 60%),
+        radial-gradient(ellipse at 85% 89%, #e1e7dc 0%, transparent 60%);
+    }
+    .cover {
+      width: min(100%, 1110px);
+      display: grid;
+      grid-template-columns: minmax(0, .82fr) minmax(0, 1fr);
+      grid-template-areas: "identity image" "start image";
+      column-gap: clamp(22px, 6vw, 94px);
+      align-items: center;
+    }
+    .identity { grid-area: identity; align-self: end; }
+    .kicker {
+      display: flex;
+      align-items: center;
+      gap: .8em;
+      margin: 0 0 1.45em;
+      color: #43584c;
+      font-size: .71rem;
+      font-weight: 750;
+      letter-spacing: .23em;
+      text-transform: uppercase;
+    }
+    .kicker::before { content: ""; width: 26px; height: 1px; background: #87968a; }
+    h1 {
+      margin: 0;
+      color: #331b25;
+      font: 400 clamp(4rem, 9.8vw, 8.2rem)/.79 Georgia, "Times New Roman", serif;
+      letter-spacing: -.087em;
+    }
+    h1 span { display: block; }
+    h1 span + span { color: #782c42; font-style: italic; margin-left: .42em; }
+    .portrait {
+      grid-area: image;
+      margin: 0;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #e9e5d8;
+      border: 1px solid #786a4a23;
+      box-shadow: 0 24px 70px -39px #4b403982;
+    }
+    .portrait img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; display: block; }
+    .start { grid-area: start; align-self: start; margin-top: clamp(20px, 3.8vw, 55px); }
+    .start p { color: #43584c; font-size: clamp(.91rem, 1.4vw, 1.125rem); margin: 0 0 1.15rem; }
+    #play {
+      min-height: 57px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 36px;
+      padding: 0 22px;
+      color: #fffaf4;
+      background: #682a40;
+      border: 1px solid #682a40;
+      border-radius: 11px;
+      box-shadow: 0 7px 18px -9px #64263b80;
+      font-size: 1.05rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    #play:hover { background: #7c344d; }
+    #play:active { background: #522033; }
+    #play:focus-visible { outline: 3px solid #283c34; outline-offset: 4px; }
+    #play svg { width: 20px; height: 20px; }
+    @media (orientation: portrait) and (max-width: 800px) {
+      .cover {
+        max-width: 520px;
+        grid-template: "identity" "image" "start" / minmax(0,1fr);
+        justify-items: center;
+        text-align: center;
+        row-gap: clamp(13px, 3svh, 29px);
+      }
+      .kicker { justify-content: center; margin-bottom: 1.25em; }
+      h1 { font-size: clamp(3.5rem, 12.6vw, 6.65rem); line-height: .85; }
+      h1 span { display: inline; }
+      h1 span + span { margin-left: .06em; }
+      .portrait { width: min(100%, 58svh); }
+      .start { margin-top: 0; width: min(100%, 58svh); }
+      #play { width: 100%; }
+      .start p { margin-bottom: .8rem; }
+    }
+    @media (orientation: landscape) and (max-height: 540px) {
+      .cover { width: min(100%, 850px); grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+      .portrait { width: min(100%, calc(100svh - 44px)); justify-self: end; border-radius: 14px; }
+      .kicker { font-size: .65rem; margin-bottom: 1.2em; }
+      h1 { font-size: clamp(3.15rem, 15svh, 5.15rem); }
+      .start { margin-top: 16px; }
+      .start p { margin-bottom: .7rem; }
+      #play { min-height: 49px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="cover">
+    <header class="identity">
+      <p class="kicker">A little sensory toy</p>
+      <h1><span>Slime</span> <span>Table</span></h1>
+    </header>
+    <figure class="portrait">
+      <img src="assets/title/cherry-glass.webp" width="1024" height="1024" alt="">
+    </figure>
+    <div class="start">
+      <p>Squish, stretch, and see what happens.</p>
+      <a id="play" href="Slime-Table.html?demo=on&amp;preset=celadon-glass&amp;pockets=softbox&amp;bubbleMerge=on&amp;bubblePressure=on&amp;response=on&amp;shape=round&amp;backdrop=rainwashed-celadon&amp;tools=on&amp;maker=on&amp;firstMinute=on&amp;bridge=on&amp;stitch=on&amp;windowpane=on&amp;clouding=on&amp;edge=smooth&amp;comb=on&amp;cubes=optional&amp;glitter=on&amp;glitterLook=fine&amp;thumbprint=on&amp;gestureaudio=on&amp;resume=on" aria-label="Play Slime Table">Play
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+      </a>
+      <p><a id="thumb-trail-review" href="Slime-Table.html?demo=on&amp;preset=celadon-glass&amp;pockets=softbox&amp;bubbleMerge=on&amp;bubblePressure=on&amp;response=on&amp;shape=round&amp;backdrop=rainwashed-celadon&amp;tools=on&amp;maker=on&amp;firstMinute=on&amp;bridge=on&amp;stitch=on&amp;windowpane=on&amp;clouding=on&amp;edge=smooth&amp;comb=on&amp;cubes=optional&amp;glitter=on&amp;glitterLook=fine&amp;thumbprint=on&amp;gestureaudio=on&amp;resume=on&amp;thumbTrail=on">Try Thumb Trail (review)</a></p>
+      <p><a id="score-slice-review" href="Slime-Table.html?demo=on&amp;preset=celadon-glass&amp;pockets=softbox&amp;bubbleMerge=on&amp;bubblePressure=on&amp;response=on&amp;shape=round&amp;backdrop=rainwashed-celadon&amp;tools=on&amp;maker=on&amp;firstMinute=on&amp;bridge=on&amp;stitch=on&amp;windowpane=on&amp;clouding=on&amp;edge=smooth&amp;comb=on&amp;cubes=optional&amp;glitter=on&amp;glitterLook=fine&amp;thumbprint=on&amp;gestureaudio=on&amp;resume=on&amp;cutterDepth=on">Try Score / Slice (review)</a></p>
+      <p><a id="snail-review" href="Slime-Table.html?demo=on&amp;preset=celadon-glass&amp;pockets=softbox&amp;bubbleMerge=on&amp;bubblePressure=on&amp;response=on&amp;shape=round&amp;backdrop=rainwashed-celadon&amp;tools=on&amp;maker=on&amp;firstMinute=on&amp;bridge=on&amp;stitch=on&amp;windowpane=on&amp;clouding=on&amp;edge=smooth&amp;comb=on&amp;cubes=optional&amp;glitter=on&amp;glitterLook=fine&amp;thumbprint=on&amp;gestureaudio=on&amp;resume=on&amp;snailValve=on">Try Deflate (review)</a></p>
+      <p><a id="workshop-review" href="Slime-Table.html?demo=on&amp;preset=celadon-glass&amp;pockets=softbox&amp;bubbleMerge=on&amp;bubblePressure=on&amp;response=on&amp;shape=round&amp;backdrop=rainwashed-celadon&amp;tools=on&amp;maker=on&amp;firstMinute=on&amp;bridge=on&amp;stitch=on&amp;windowpane=on&amp;clouding=on&amp;edge=smooth&amp;comb=on&amp;cubes=optional&amp;glitter=on&amp;glitterLook=fine&amp;thumbprint=on&amp;gestureaudio=on&amp;resume=on&amp;cutterDepth=on&amp;snailValve=on&amp;jellyShell=on&amp;colorFold=on">Try Workshop (review)</a></p>
+      <p><a id="larger-tray-review" href="Slime-Table.html?demo=on&amp;preset=celadon-glass&amp;pockets=softbox&amp;bubbleMerge=on&amp;bubblePressure=on&amp;response=on&amp;shape=round&amp;backdrop=rainwashed-celadon&amp;tools=on&amp;maker=on&amp;firstMinute=on&amp;bridge=on&amp;stitch=on&amp;windowpane=on&amp;clouding=on&amp;edge=smooth&amp;comb=on&amp;cubes=optional&amp;glitter=on&amp;glitterLook=fine&amp;thumbprint=on&amp;gestureaudio=on&amp;resume=on&amp;cutterDepth=on&amp;snailValve=on&amp;jellyShell=on&amp;colorFold=on&amp;traySize=large">Try larger phone tray (review)</a></p>
+      <p><a id="honey-satin-review" href="Slime-Table.html?demo=on&amp;preset=celadon-glass&amp;pockets=softbox&amp;bubbleMerge=on&amp;bubblePressure=on&amp;response=on&amp;shape=round&amp;backdrop=rainwashed-celadon&amp;tools=on&amp;maker=on&amp;firstMinute=on&amp;bridge=on&amp;stitch=on&amp;windowpane=on&amp;clouding=on&amp;edge=smooth&amp;comb=on&amp;cubes=optional&amp;glitter=on&amp;glitterLook=fine&amp;thumbprint=on&amp;gestureaudio=on&amp;resume=on&amp;cutterDepth=on&amp;snailValve=on&amp;jellyShell=on&amp;colorFold=on&amp;traySize=large&amp;satinHoney=on">Try Satin Honey (review)</a></p>
+      <p><a id="table-review" href="Slime-Table.html?demo=on&amp;preset=celadon-glass&amp;pockets=softbox&amp;bubbleMerge=on&amp;bubblePressure=on&amp;response=on&amp;shape=round&amp;backdrop=rainwashed-celadon&amp;tools=on&amp;maker=on&amp;firstMinute=on&amp;bridge=on&amp;stitch=on&amp;windowpane=on&amp;clouding=on&amp;edge=smooth&amp;comb=on&amp;cubes=optional&amp;glitter=on&amp;glitterLook=fine&amp;thumbprint=on&amp;gestureaudio=on&amp;resume=on&amp;cutterDepth=on&amp;snailValve=on&amp;jellyShell=on&amp;colorFold=on&amp;traySize=large&amp;satinHoney=on&amp;layout=table&amp;materials=on">Try Full-screen Table (review)</a></p>
+      <p><a id="ruby-pull-review" href="Slime-Table.html?demo=on&amp;preset=celadon-glass&amp;pockets=softbox&amp;bubbleMerge=on&amp;bubblePressure=on&amp;response=on&amp;shape=round&amp;backdrop=rainwashed-celadon&amp;tools=on&amp;maker=on&amp;firstMinute=on&amp;bridge=on&amp;stitch=on&amp;windowpane=on&amp;clouding=on&amp;edge=smooth&amp;comb=on&amp;cubes=optional&amp;glitter=on&amp;glitterLook=fine&amp;thumbprint=on&amp;gestureaudio=on&amp;resume=on&amp;cutterDepth=on&amp;snailValve=on&amp;jellyShell=on&amp;colorFold=on&amp;traySize=large&amp;satinHoney=on&amp;rubyPull=on">Try Ruby Pull (review)</a></p>
+      <p><a id="shell-review" href="Slime-Table.html?demo=on&amp;preset=celadon-glass&amp;pockets=softbox&amp;bubbleMerge=on&amp;bubblePressure=on&amp;response=on&amp;shape=round&amp;backdrop=rainwashed-celadon&amp;tools=on&amp;maker=on&amp;firstMinute=on&amp;bridge=on&amp;stitch=on&amp;windowpane=on&amp;clouding=on&amp;edge=smooth&amp;comb=on&amp;cubes=optional&amp;glitter=on&amp;glitterLook=fine&amp;thumbprint=on&amp;gestureaudio=on&amp;resume=on&amp;jellyShell=on">Try Jelly Shell (review)</a></p>
+    </div>
+  </main>
+</body>
+</html>
